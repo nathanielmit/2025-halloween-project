@@ -1,0 +1,7 @@
+openai
+pydub
+sounddevice
+numpy
+RPi.GPIO
+python-dotenv
+
